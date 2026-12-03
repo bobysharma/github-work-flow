@@ -1,0 +1,13 @@
+name: firstjob
+on: workflow_dispatch
+jobs:
+    first-jobs:
+      runs-on: ubuntu-latest
+      steps:
+        - name: firrst job
+          run: echo"first jobs"
+        - name: second step
+          run: echo" second job step"
+          
+          
+      
