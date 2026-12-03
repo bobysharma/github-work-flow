@@ -5,9 +5,9 @@ jobs:
       runs-on: ubuntu-latest
       steps:
         - name: firrst job
-          run: echo"first jobs"
+          run: echo "first jobs"
         - name: second step
-          run: echo"second job step"
+          run: echo "second job step"
           
           
       
