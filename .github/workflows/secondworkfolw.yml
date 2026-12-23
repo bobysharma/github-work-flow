@@ -7,3 +7,10 @@ jobs:
     steps:
         - name: github_second
           run: echo "hello github"
+
+
+  second-job:
+    runs_on: ubuntu-latest
+    steps:
+        - name: github_second_rahul
+          run: echo "hello rahul github"
