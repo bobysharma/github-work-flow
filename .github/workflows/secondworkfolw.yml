@@ -1,0 +1,9 @@
+name: second_flow
+on: 
+  workflow_dispatch:
+jobs:
+  first-job:
+    runs_on: ubuntu-latest
+    steps:
+        - name: github_second
+          run: echo "hello github"
